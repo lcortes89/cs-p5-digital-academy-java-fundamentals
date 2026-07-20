@@ -20,8 +20,6 @@ public final class App {
         Pet max = new Pet("Max");
         Pet garfield = new Pet("Garfield", 10);
 
-        
-
         // System.out.println("Hello World!");
         // System.out.println(garfield.name);
         // System.out.println(garfield.getAge());
