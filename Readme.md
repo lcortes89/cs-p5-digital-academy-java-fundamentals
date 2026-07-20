@@ -2,6 +2,9 @@
 
 Repositorio con los ejercicios de Java del curso, organizados por tema dentro de `src/main/java/org/factoriaf5/`.
 
+🔗 [Ver este repositorio en GitHub] (https://github.com/lcortes89/cs-p5-digital-academy-java-fundamentals=
+
+
 ## Ejercicio: Modelado de la clase Persona
 
 ### Descripción
@@ -40,7 +43,7 @@ La clase está testeada con JUnit 5 y Hamcrest, cubriendo el constructor (un tes
 
 
 ### Estructura de carpetas
-
+```
 cs-p5-digital-academy-java-fundamentals/
 ├── src/
 │   ├── images/
@@ -50,7 +53,7 @@ cs-p5-digital-academy-java-fundamentals/
 │   └── test/java/org/factoriaf5/oop/persona/
 │       └── PersonaTest.java
 └── README.md
-
+```
 
 ### Ubicación en el repositorio
 
